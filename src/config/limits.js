@@ -1,0 +1,41 @@
+export const PARAM_LIMITS = {
+  // Tab 1: Proporsi & Off-Road
+  L: { min: 4100, max: 5250, step: 10, unit: 'mm', label: 'Panjang Keseluruhan (L)' },
+  W: { min: 1750, max: 2100, step: 10, unit: 'mm', label: 'Lebar Badan (W)' },
+  H: { min: 1550, max: 1980, step: 10, unit: 'mm', label: 'Tinggi Keseluruhan (H)' },
+  hg: { min: 150, max: 290, step: 5, unit: 'mm', label: 'Kelegaan Tanah (hg)' },
+  wheelbaseRatio: { min: 0.55, max: 0.65, step: 0.005, unit: 'nisbah', label: 'Nisbah Jarak Roda (WB/L)' },
+  frontOverhangShare: { min: 0.38, max: 0.56, step: 0.01, unit: 'nisbah', label: 'Imbangan Unjuran Depan' },
+  approachAngle: { min: 15, max: 42, step: 1, unit: '°', label: 'Sudut Pendekatan (Approach)' },
+  departureAngle: { min: 16, max: 40, step: 1, unit: '°', label: 'Sudut Pelepasan (Departure)' },
+
+  // Tab 2: Ukiran & Styling
+  hoodRatio: { min: 0.20, max: 0.35, step: 0.005, unit: 'nisbah', label: 'Nisbah Panjang Hud' },
+  roofRatio: { min: 0.20, max: 0.52, step: 0.005, unit: 'nisbah', label: 'Nisbah Panjang Bumbung' },
+  grilleTilt: { min: 64, max: 88, step: 1, unit: '°', label: 'Kecondongan Gril Hadapan' },
+  noseHeightRatio: { min: 0.36, max: 0.54, step: 0.01, unit: 'nisbah', label: 'Tinggi Muncung Hadapan' },
+  hoodAngle: { min: 2, max: 15, step: 0.5, unit: '°', label: 'Sudut Kecondongan Hud' },
+  frontTaper: { min: 0.04, max: 0.24, step: 0.01, unit: 'nisbah', label: 'Tirusan Bucu Depan' },
+  windshieldAngle: { min: 24, max: 44, step: 1, unit: '°', label: 'Sudut Cermin Hadapan (θw)' },
+  rearGlassAngle: { min: 26, max: 86, step: 1, unit: '°', label: 'Sudut Tiang-D / Belakang (θb)' },
+  roofCrown: { min: 5, max: 80, step: 1, unit: 'mm', label: 'Lengkungan Bumbung (Crown)' },
+  beltlineRatio: { min: 0.52, max: 0.68, step: 0.005, unit: 'nisbah', label: 'Tinggi Garisan Pinggang' },
+  beltlineRake: { min: 0, max: 6.5, step: 0.2, unit: '°', label: 'Kecondongan Pinggang (Rake)' },
+  tumblehome: { min: 6, max: 28, step: 1, unit: '°', label: 'Kecondongan Kaca (Tumblehome)' },
+  shoulderShelf: { min: 20, max: 95, step: 1, unit: 'mm', label: 'Lebar Bahu Badan (Shoulder)' },
+  rearHaunch: { min: 0, max: 85, step: 1, unit: 'mm', label: 'Kembangan Pinggul (Haunch)' },
+  rockerTuckIn: { min: 0.02, max: 0.14, step: 0.005, unit: 'nisbah', label: 'Tirusan Bawah Pintu (Tuck-in)' },
+  doorScallop: { min: 0, max: 45, step: 1, unit: 'mm', label: 'Lekukan Bawah Pintu (Scallop)' },
+  rearTaper: { min: 0.03, max: 0.18, step: 0.01, unit: 'nisbah', label: 'Tirusan Ekor (Boat-tail)' },
+  edgeSharpness: { min: 0.15, max: 0.90, step: 0.05, unit: 'indeks', label: 'Ketajaman Bucu (Tension)' },
+
+  // Tab 3: Perincian & Ruang Tayar
+  wheelArchDiameter: { min: 660, max: 880, step: 5, unit: 'mm', label: 'Diameter Ruang Tayar (Dw)' },
+  wheelArchDepth: { min: 180, max: 280, step: 5, unit: 'mm', label: 'Kedalaman Ruang Tayar (dw)' },
+  fenderFlareWidth: { min: 0, max: 55, step: 1, unit: 'mm', label: 'Tonjolan Fender Flare' },
+  fenderFlareThickness: { min: 25, max: 70, step: 1, unit: 'mm', label: 'Lebar Bingkai Fender' },
+  grilleDepth: { min: 0, max: 55, step: 1, unit: 'mm', label: 'Kedalaman Lekukan Gril' },
+  roofRailHeight: { min: 22, max: 75, step: 1, unit: 'mm', label: 'Tinggi Rel Bumbung' },
+  roofSpoilerLength: { min: 0, max: 190, step: 5, unit: 'mm', label: 'Panjang Spoiler Bumbung' },
+  diffuserFins: { min: 0, max: 6, step: 1, unit: 'bilah', label: 'Bilangan Sirip Diffuser' },
+};
