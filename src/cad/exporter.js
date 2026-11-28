@@ -110,8 +110,7 @@ export function exportToSTEP(geometries, modelName = 'SUV_Parametric_Body') {
   lines.push('ENDSEC;');
   lines.push('END-ISO-10303-21;');
 
-  return new Blob([lines.join('
-')], { type: 'application/step' });
+return new Blob([lines.join('\n')], { type: 'application/step' });
 }
 
 /**
